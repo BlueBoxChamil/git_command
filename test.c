@@ -2,5 +2,6 @@
 int main(int argc, char const *argv[])
 {
     printf("aaa\r\n");
+    printf("bbb\r\n");
     return 0;
 }
