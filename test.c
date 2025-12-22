@@ -7,5 +7,6 @@ int main(int argc, char const *argv[])
     printf("ccc\r\n");
 
     printf("bbb\r\n");
+    int d = 0;
     return 0;
 }
