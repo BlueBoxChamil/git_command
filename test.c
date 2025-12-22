@@ -1,6 +1,7 @@
 #include "stdio.h"
 int main(int argc, char const *argv[])
 {
+    int e = 0;
     printf("aaa\r\n");
 
     printf("ccc\r\n");
