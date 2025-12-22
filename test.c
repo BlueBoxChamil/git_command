@@ -2,6 +2,7 @@
 #include "stdio.h"
 int main(int argc, char const *argv[])
 {
+    int h = 0;
     int g = 0;
     int f = 0;
     int e = 0;
